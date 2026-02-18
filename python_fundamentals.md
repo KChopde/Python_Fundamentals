@@ -1,9 +1,5 @@
 # Python Fundamentals (Quick Reference)
 
-This is a concise, interview/DSA-friendly cheat sheet of Python fundamentals.
-
----
-
 ## 1) Variables & Types
 ```python
 x = 10           # int
